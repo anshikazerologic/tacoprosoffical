@@ -1,0 +1,221 @@
+/* Container */
+.carousel-container {
+    padding: 40px 0;
+    text-align: center;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Slides */
+.custom-slide {
+    width: clamp(280px, 70vw, 450px);
+    transition: transform 0.4s ease, opacity 0.4s ease;
+    opacity: 0.6;
+    transform: scale(0.85);
+
+}
+
+.custom-slide2 {
+    width: clamp(280px, 70vw, 450px);
+    transition: transform 0.4s ease, opacity 0.4s ease;
+    opacity: 0.6;
+    transform: scale(0.85);
+    height: 600px;
+}
+
+/* Active slide */
+.carousel-container .swiper-slide-active {
+    opacity: 1 !important;
+    transform: scale(1.12) !important;
+    z-index: 5;
+}
+
+.swiper {
+    width: 100%;
+    margin: 30px 0;
+    overflow: visible;
+}
+
+/* Title */
+.sw-title {
+    font-family: 'Houseofcards', sans-serif;
+    font-size: 32px;
+    text-transform: uppercase;
+    margin: 0;
+    transition: 0.4s ease;
+}
+
+.carousel-container .swiper-slide-active .sw-title {
+    font-size: 52px;
+}
+
+
+/* Image */
+.image-container img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+
+
+/* ARROWS */
+.sw-button-prev,
+.sw-button-next {
+    width: auto;
+    height: auto;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.2s ease;
+    padding: 12px;
+}
+
+.sw-button-prev {
+    background: rgba(234, 220, 207, 0.4);
+}
+
+.sw-button-next {
+    background: #fff;
+    box-shadow: 0 4px 0 #4a7c44;
+}
+
+.sw-button-prev:hover,
+.sw-button-next:hover {
+    transform: scale(1.08);
+}
+
+/* DOT CONTAINER */
+.sw-pagination-container {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+/* DOTS */
+.sw-bullet {
+    width: 10px;
+    height: 10px;
+    background: #a0a0a0;
+    border-radius: 50%;
+    opacity: 0.5;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* ACTIVE DOT */
+.sw-bullet.swiper-pagination-bullet-active {
+    width: 26px;
+    border-radius: 10px;
+    background: #606060;
+    opacity: 1;
+}
+
+.carousel-container .swiper-slide-active .sw-title {
+    font-size: 48px;
+}
+
+.swe {
+    max-height: 400px;
+    max-width: 400px;
+}
+
+/* Desktop */
+@media (min-width: 768px) {
+    .carousel-container {
+        padding: 60px 0;
+    }
+
+    .sw-title {
+        font-size: 40px;
+    }
+
+    .carousel-container .swiper-slide-active .sw-title {
+        font-size: 52px;
+    }
+
+    .sw-controls-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 38px;
+    width: 220px !important;
+}
+
+
+
+}
+
+
+    .sw-controls-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 38px;
+    width: auto;
+}
+
+
+
+.sw-desc {
+    max-width: 100%;
+    text-align: center;
+    padding: 10px 25px;
+}
+
+.sw-title2 {
+    text-transform: uppercase;
+    margin-top: 24px;
+    font-family: 'Houseofcards';
+}
+
+.carousel-container .swiper-slide-active .sw-title2 {
+    font-size: 52px;
+    text-transform: uppercase;
+}
+
+.carousel-container .swiper-slide-active .sw-title2 {
+    font-size: 36px;
+    text-transform: uppercase;
+    font-family: 'Houseofcards';
+}
+
+
+.carousel-container .swiper-slide-active .sw-title {
+    font-size: 36px;
+}
+
+/* ONLY affects this carousel on mobile */
+@media (max-width: 768px) {
+    .carousel-container .swe {
+        max-width: 90vw;
+        max-height: 300px;
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+        margin: 0 auto;
+    }
+
+    .custom-slide {
+        width: clamp(280px, 70vw, 450px);
+        transition: transform 0.4s ease, opacity 0.4s ease;
+        opacity: 0.6;
+        transform: scale(0.85);
+        height: 271px;
+    }
+
+    .sw-button-next {
+        display: none;
+    }
+
+    .carousel-container .swiper-slide-active .sw-title2 {
+        font-size: 32px;
+    }
+}

@@ -1,0 +1,196 @@
+/* Base Styles & Variables */
+:root {
+  --ox-bg-color: #E3501d;
+  /* Burnt orange from image */
+  --ox-bg-color2: #538C42;
+  /* Burnt orange from image */
+  --ox-text-white: #ffffff;
+  --ox-text-muted: #fff;
+  --ox-font-main: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.ox-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 600px;
+  /* Limits width on desktop/large tabs */
+  margin: 0 auto;
+  font-family: var(--ox-font-main);
+  overflow: hidden;
+}
+
+
+
+
+/* Text Section */
+.ox-content {
+  background-color: var(--ox-bg-color);
+  color: var(--ox-text-white);
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  color: #efe2c0;
+}
+
+.ox-content-2 {
+  background-color: var(--ox-bg-color2);
+  color: var(--ox-text-white);
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+
+.ox-overline {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #fff;
+  font-family: 'Houseofcards' !important;
+}
+
+.ox-title {
+  font-size: 32px;
+  font-weight: 900;
+  line-height: 1.1;
+  margin: 0;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.ox-description {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ox-text-muted);
+  margin: 10px 0 20px 0;
+  color: #fff;
+}
+
+.ox-cta {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Houseofcards';
+}
+
+.ox-cta:hover {
+  opacity: 0.8;
+}
+
+/* Image Section */
+.ox-image-container {
+  width: 100%;
+  line-height: 0;
+  /* Removes bottom gap */
+}
+
+.ox-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+
+
+/* Tablet / Larger Device Responsive Adjustments */
+@media (min-width: 768px) {
+  .ox-content {
+    padding: 60px 50px;
+    gap: 20px;
+  }
+
+  .ox-image {
+        height: 720px;
+        display: block;
+        object-fit: cover;
+        width: 100%;
+        max-height: 720px;
+    }
+
+  .ox-title {
+    font-size: 36px;
+  }
+
+
+  .row-rev {
+    flex-direction: row-reverse;
+  }
+
+  .row-rev2 {
+    flex-direction: row;
+  }
+
+  .ox-card {
+    display: flex;
+    width: 100%;
+    max-width: unset;
+    margin: 0 auto;
+    font-family: var(--ox-font-main);
+    overflow: hidden;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .ox-content-2 {
+    background-color: var(--ox-bg-color2);
+    color: var(--ox-text-white);
+    padding: 65px 75px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 50%;
+    height: 720px;
+  }
+
+  .ox-content {
+    padding: 60px 50px;
+    gap: 20px;
+    max-height: 720px;
+  }
+
+  .ox-title {
+    font-size: 80px;
+    max-width: 552px;
+  }
+
+  .ox-description {
+    font-size: 20px;
+    width: 475px;
+  }
+
+  .ox-content {
+    padding: 60px 50px;
+
+    height: 720px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    width: 50%;
+  }
+
+ 
+
+  .ox-image-container {
+    width: 50%;
+    line-height: 0;
+  }
+
+  .ox-cta {
+    color: #EADCCF;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 32px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Houseofcards';
+  }
+}

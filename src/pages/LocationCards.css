@@ -1,0 +1,262 @@
+/* --- TACOPROS BRAND VARIABLES --- */
+:root {
+  --tp-terracotta: #e4531e;
+  --tp-accent: #e4531e;
+  --tp-dark: #2d3136;
+  --tp-green: #528042;
+  --tp-beige: #e8ddd0;
+  --tp-white: #ffffff;
+}
+
+/* --- SECTION LAYOUT --- */
+.mn-svh {
+  margin-top: 100px;
+
+}
+
+#location {
+  max-width: 1167px;
+  width: 100%;
+}
+
+.bcjj {
+  color: var(--tp-dark);
+  font-family: 'Houseofcards', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* --- SEARCH & FILTERS --- */
+.widthkk {
+  width: 320px;
+  margin-bottom: 50px;
+  background: var(--tp-beige) !important;
+  border: none !important;
+}
+
+.country-btn {
+  padding: 8px 15px !important;
+  font-family: 'Houseofcards', sans-serif;
+  text-transform: uppercase;
+  font-size: 14px;
+  border: none !important;
+  background: transparent;
+  color: var(--tp-dark) !important;
+  transition: all 0.3s ease;
+}
+
+/* Active State for Country Toggles */
+.btn-group .country-btn.btn-primary {
+  background-color: var(--tp-accent) !important;
+  color: white !important;
+  box-shadow: 0 4px 10px rgba(177, 128, 111, 0.3);
+}
+
+.njj {
+  margin-left: 10px;
+  font-family: 'RobotoSlab', serif;
+}
+
+/* --- LOCATION CARD DESIGN --- */
+.card2 {
+  text-align: left;
+  margin: auto;
+  border-radius: 0px; /* Sharp edges for Tacopros style */
+  width: 348px;
+  height: auto;
+  min-height: 440px;
+  overflow: hidden;
+  border: 1px solid var(--tp-beige);
+  background: #fff;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.6s forwards;
+  transition: border-color 0.3s ease;
+    border-color: var(--tp-accent);
+}
+
+
+
+.one {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #eee;
+  border-bottom: 3px solid var(--tp-accent);
+}
+
+.two {
+  width: 100%;
+  padding: 20px 15px;
+  display: flex;
+  box-sizing: border-box;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card2 h1.heading {
+  color: var(--tp-dark);
+  font-family: 'Houseofcards', sans-serif;
+  font-size: 1.6rem;
+  margin: 0 0 10px 0;
+  text-transform: uppercase;
+}
+
+.address2 {
+  font-family: 'RobotoSlab', serif;
+  font-size: 15px;
+  line-height: 1.4;
+  color: #555;
+  margin-bottom: 15px;
+
+}
+
+/* --- ACTION BUTTONS --- */
+.actions2 {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.btn2 {
+  flex: 1;
+  height: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Houseofcards', sans-serif;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  border-radius: 0; /* Keep it consistent with input fields */
+}
+
+/* Directions Button (Outline Style) */
+.primary2 {
+  border: 1px solid var(--tp-dark);
+  color: var(--tp-dark);
+  background: white;
+}
+
+
+
+/* Order Online Button (Solid Green/Terracotta) */
+.btn-3 {
+  background: var(--tp-green); /* Tacopros Green */
+  color: #fff;
+  border: none;
+}
+
+
+
+ .nbh {
+        font-size: 18px;
+        font-family: 'Houseofcards' !important;
+        font-weight: 600;
+    }
+
+/* --- ANIMATIONS & UTILS --- */
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.gap-4 {
+  gap: 2rem !important;
+}
+
+/* --- RESPONSIVE DESIGN --- */
+@media (max-width: 1024px) {
+  #location {
+    width: 100%;
+    margin-top: 45px;
+  }
+
+  .mn-svh {
+    margin-top: 0px;
+  }
+
+  .widthkk {
+    width: 348px;
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .card2 {
+    width: 90%;
+    max-width: 360px;
+  }
+}
+
+@media (max-width: 768px) {
+ 
+  
+  .btn2 {
+    width: 100%;
+  }
+
+      .nbh {
+        font-size: 16px;
+        font-family: 'Houseofcards' !important;
+        font-weight: 600;
+    }
+}
+
+
+
+/* Container for the US/Canada/UK toggle */
+.widthkk {
+  width: 320px;
+  margin: 0 auto 50px auto;
+  background-color: #e8ddd0; /* Beige background from your image */
+  display: flex;
+  padding: 0;
+  border: none;
+  border-radius: 0 !important; /* Forces sharp corners */
+  overflow: hidden;
+}
+
+/* Individual Tab Buttons */
+.country-btn {
+  flex: 1;
+  padding: 12px 0 !important;
+  border: none !important;
+  border-radius: 0 !important; /* Forces sharp corners */
+  background: transparent;
+  font-family: 'Houseofcards', sans-serif;
+  font-size: 16px;
+  color: #2d3136 !important;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* The Active Tab (Selected Country) */
+.btn-group .country-btn.btn-primary, 
+.country-btn.active {
+  background-color: #B1806F !important; /* Terracotta color from your form */
+  color: #ffffff !important;
+  font-weight: bold;
+  /* Optional: Adds a subtle shadow to make the active tab "pop" like the image */
+  box-shadow: 2px 0 5px rgba(0,0,0,0.1); 
+}
+
+.nbh{
+  color: white;
+}
+
+.nbhh {
+    color: #E4531E;
+    font-family: 'Houseofcards' !important;
+    font-size: 18px;
+}

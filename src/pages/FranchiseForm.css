@@ -1,0 +1,158 @@
+/* --- THEME COLORS --- */
+:root {
+    --tp-beige: #e8ddd0;
+    --tp-terracotta: #a67c6c;
+    --tp-dark: #2d3136;
+    --tp-green: #528042;
+    --tp-accent: #B1806F;
+    --tp-white: #fff;
+}
+
+/* --- CONTAINER & TYPOGRAPHY --- */
+.bhjk {
+    max-width: 1024px;
+    margin: 40px auto;
+    padding: 40px;
+    font-family: 'RobotoSlab', sans-serif;
+ 
+}
+
+.bhjk h4 {
+    font-family: 'Houseofcards', sans-serif;
+    color: var(--tp-dark);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+    border-bottom: 2px solid var(--tp-beige);
+    padding-bottom: 10px;
+}
+
+/* --- STEPPER LOGIC --- */
+.progress {
+    background-color: #ddd !important;
+    overflow: visible !important;
+}
+
+.progress-bar {
+    background-color: var(--tp-accent) !important;
+    transition: width 0.4s ease;
+}
+
+.circle {
+    width: 45px;
+    height: 45px;
+    background: var(--tp-white);
+    border: 2px solid var(--tp-accent);
+    color: var(--tp-accent);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    z-index: 2;
+    transition: all 0.3s ease;
+ 
+}
+
+.circle.active {
+    background: var(--tp-accent);
+    color: white;
+}
+
+.circle.completed {
+    background: var(--tp-accent);
+    border-color: var(--tp-accent);
+}
+
+
+
+/* --- INPUTS & FORMS --- */
+.form-control {
+    padding: 12px 15px !important;
+    border: 1px solid var(--tp-accent) !important;
+    border-radius: 0 !important;
+    font-size: 16px !important;
+    height: 50px;
+}
+
+textarea.form-control {
+    height: auto !important;
+}
+
+label {
+    font-family: 'Houseofcards';
+    color: var(--tp-dark);
+    font-size: 13px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+/* --- RADIOS & CHECKBOXES (Buggy Fix) --- */
+.form-check-input {
+    width: 1.2em;
+    height: 1.2em;
+    margin-top: 0.25em;
+    cursor: pointer;
+    accent-color: var(--tp-accent);
+    border: 1px solid var(--tp-accent) !important;
+}
+
+.form-check-label {
+    font-family: 'Arial', sans-serif;
+    text-transform: none;
+    font-size: 15px;
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+/* --- BUTTONS --- */
+.btn-primary, .btn-success, .btn-outline-secondary {
+    font-family: 'Houseofcards' !important;
+    text-transform: uppercase;
+    border-radius: 0 !important;
+    padding: 12px 30px !important;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px !important;
+}
+
+.btn-primary, .btn-success {
+    background-color: var(--tp-green) !important;
+    border: none !important;
+}
+
+.btn-outline-secondary {
+    border: 1px solid var(--tp-dark) !important;
+    color: var(--tp-dark) !important;
+}
+
+/* Dynamic Widths */
+.next-btn.full-width, .btn-success { width: 100% !important; }
+
+
+/* --- MOBILE OPTIMIZATION --- */
+@media (max-width: 768px) {
+    .bhjk { padding: 20px 15px; }
+    .circle { width: 35px; height: 35px; }
+    .mnone { font-size: 10px; }
+    
+    .btn-primary, .btn-success, .btn-outline-secondary, .next-btn.half-width {
+        width: 100% !important;
+        margin-bottom: 10px;
+    }
+
+    .d-flex.justify-content-between.mt-4 {
+        flex-direction: column-reverse;
+    }
+
+    small.mnone {
+    display: block;
+    margin-top: 10px;
+    font-family: 'Houseofcards';
+    text-transform: uppercase;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+}
